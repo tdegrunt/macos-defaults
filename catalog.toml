@@ -1,0 +1,213 @@
+# Curated from https://macos-defaults.com/. Multiple categories may share a domain.
+
+[[domains]]
+name = "Dock"
+id = "com.apple.dock"
+settings = [
+  { key = "orientation", label = "Position" },
+  { key = "tilesize", label = "Icon size" },
+  { key = "autohide", label = "Autohide", kind = "boolean" },
+  { key = "autohide-time-modifier", label = "Autohide animation time" },
+  { key = "autohide-delay", label = "Autohide delay" },
+  { key = "show-recents", label = "Show recent apps", kind = "boolean" },
+  { key = "mineffect", label = "Minimize effect" },
+  { key = "static-only", label = "Active applications only", kind = "boolean" },
+  { key = "scroll-to-open", label = "Scroll to Exposé app", kind = "boolean" },
+  { key = "enable-spring-load-actions-on-all-items", label = "Spring loading for all items", kind = "boolean" },
+]
+
+[[domains]]
+name = "Screenshots"
+id = "com.apple.screencapture"
+settings = [
+  { key = "disable-shadow", label = "Disable window shadow", kind = "boolean" },
+  { key = "include-date", label = "Include date", kind = "boolean" },
+  { key = "location", label = "Location" },
+  { key = "show-thumbnail", label = "Display thumbnail", kind = "boolean" },
+  { key = "type", label = "Format" },
+]
+
+[[domains]]
+name = "Safari"
+id = "com.apple.Safari"
+settings = [{ key = "ShowFullURLInSmartSearchField", label = "Show full URL", kind = "boolean" }]
+
+[[domains]]
+name = "Finder"
+id = "com.apple.finder"
+settings = [
+  { key = "QuitMenuItem", label = "Allow quitting Finder", kind = "boolean" },
+  { key = "AppleShowAllFiles", label = "Show hidden files", kind = "boolean" },
+  { key = "ShowPathbar", label = "Show path bar", kind = "boolean" },
+  { key = "FXPreferredViewStyle", label = "Default view", kind = "finder_view" },
+  { key = "_FXSortFoldersFirst", label = "Keep folders on top", kind = "boolean" },
+  { key = "FinderSpawnTab", label = "Open folders in tabs", kind = "boolean" },
+  { key = "FXDefaultSearchScope", label = "Default search scope" },
+  { key = "FXRemoveOldTrashItems", label = "Empty Bin items after 30 days", kind = "boolean" },
+  { key = "FXEnableExtensionChangeWarning", label = "Warn when changing extensions", kind = "boolean" },
+  { key = "_FXEnableColumnAutoSizing", label = "Automatically size columns", kind = "boolean" },
+  { key = "ShowStatusBar", label = "Show status bar", kind = "boolean" },
+]
+
+[[domains]]
+name = "Finder"
+id = "NSGlobalDomain"
+settings = [
+  { key = "AppleShowAllExtensions", label = "Show all extensions", kind = "boolean" },
+  { key = "NSDocumentSaveNewDocumentsToCloud", label = "Save new documents to iCloud", kind = "boolean" },
+  { key = "NSToolbarTitleViewRolloverDelay", label = "Toolbar title rollover delay" },
+  { key = "NSTableViewDefaultSizeMode", label = "Sidebar icon size" },
+]
+
+[[domains]]
+name = "Finder"
+id = "com.apple.universalaccess"
+settings = [{ key = "showWindowTitlebarIcons", label = "Show title bar icons", kind = "boolean" }]
+
+[[domains]]
+name = "Desktop"
+id = "com.apple.finder"
+settings = [
+  { key = "_FXSortFoldersFirstOnDesktop", label = "Keep folders on top", kind = "boolean" },
+  { key = "CreateDesktop", label = "Show desktop icons", kind = "boolean" },
+  { key = "ShowHardDrivesOnDesktop", label = "Show hard disks", kind = "boolean" },
+  { key = "ShowExternalHardDrivesOnDesktop", label = "Show external disks", kind = "boolean" },
+  { key = "ShowRemovableMediaOnDesktop", label = "Show removable media", kind = "boolean" },
+  { key = "ShowMountedServersOnDesktop", label = "Show connected servers", kind = "boolean" },
+]
+
+[[domains]]
+name = "Keyboard"
+id = "NSGlobalDomain"
+settings = [
+  { key = "KeyRepeat", label = "Key repeat", kind = "repeat_rate" },
+  { key = "InitialKeyRepeat", label = "Initial key repeat delay", kind = "repeat_rate" },
+  { key = "ApplePressAndHoldEnabled", label = "Press-and-hold", kind = "boolean" },
+  { key = "com.apple.keyboard.fnState", label = "Use F1, F2, etc. as standard keys", kind = "boolean" },
+  { key = "AppleKeyboardUIMode", label = "Keyboard navigation" },
+  { key = "NSAutomaticPeriodSubstitutionEnabled", label = "Add period with double-space", kind = "boolean" },
+]
+
+[[domains]]
+name = "Keyboard"
+id = "com.apple.HIToolbox"
+settings = [{ key = "AppleFnUsageType", label = "Fn key usage" }]
+
+[[domains]]
+name = "Keyboard"
+id = "kCFPreferencesAnyApplication"
+settings = [{ key = "TSMLanguageIndicatorEnabled", label = "Language indicator", kind = "boolean" }]
+
+[[domains]]
+name = "Menu Bar"
+id = "com.apple.menuextra.clock"
+settings = [
+  { key = "FlashDateSeparators", label = "Flash clock time separators", kind = "boolean" },
+  { key = "DateFormat", label = "Digital clock format" },
+]
+
+[[domains]]
+name = "Mouse"
+id = "NSGlobalDomain"
+settings = [
+  { key = "com.apple.mouse.linear", label = "Disable acceleration", kind = "boolean" },
+  { key = "com.apple.mouse.scaling", label = "Speed" },
+]
+
+[[domains]]
+name = "Mouse"
+id = "com.apple.Terminal"
+settings = [{ key = "FocusFollowsMouse", label = "Focus follows mouse", kind = "boolean" }]
+
+[[domains]]
+name = "Trackpad"
+id = "com.apple.AppleMultitouchTrackpad"
+settings = [
+  { key = "FirstClickThreshold", label = "Click weight" },
+  { key = "DragLock", label = "Dragging with drag lock", kind = "boolean" },
+  { key = "Dragging", label = "Dragging without drag lock", kind = "boolean" },
+  { key = "TrackpadThreeFingerDrag", label = "Three-finger drag", kind = "boolean" },
+]
+
+[[domains]]
+name = "Mission Control"
+id = "com.apple.dock"
+settings = [
+  { key = "mru-spaces", label = "Rearrange Spaces automatically", kind = "boolean" },
+  { key = "expose-group-apps", label = "Group windows by application", kind = "boolean" },
+]
+
+[[domains]]
+name = "Mission Control"
+id = "NSGlobalDomain"
+settings = [{ key = "AppleSpacesSwitchOnActivate", label = "Switch to Space with open windows", kind = "boolean" }]
+
+[[domains]]
+name = "Mission Control"
+id = "com.apple.spaces"
+settings = [{ key = "spans-displays", label = "Displays have separate Spaces", kind = "boolean" }]
+
+[[domains]]
+name = "Xcode"
+id = "com.apple.dt.Xcode"
+settings = [
+  { key = "IDEAdditionalCounterpartSuffixes", label = "Additional counterpart suffixes" },
+  { key = "ShowBuildOperationDuration", label = "Show build durations", kind = "boolean" },
+]
+
+[[domains]]
+name = "TextEdit"
+id = "com.apple.TextEdit"
+settings = [
+  { key = "RichText", label = "Default to rich text", kind = "boolean" },
+  { key = "SmartQuotes", label = "Smart quotes", kind = "boolean" },
+]
+
+# Single-setting domains.
+[[domains]]
+name = "Feedback Assistant"
+id = "com.apple.appleseed.FeedbackAssistant"
+settings = [{ key = "Autogather", label = "Autogather diagnostics", kind = "boolean" }]
+[[domains]]
+name = "Simulator"
+id = "com.apple.iphonesimulator"
+settings = [{ key = "ScreenShotSaveLocation", label = "Screenshot location" }]
+[[domains]]
+name = "Time Machine"
+id = "com.apple.TimeMachine"
+settings = [{ key = "DoNotOfferNewDisksForBackup", label = "Do not offer new disks for backup", kind = "boolean" }]
+[[domains]]
+name = "Activity Monitor"
+id = "com.apple.ActivityMonitor"
+settings = [{ key = "UpdatePeriod", label = "Update frequency" }, { key = "IconType", label = "Dock icon type" }]
+[[domains]]
+name = "Messages"
+id = "com.apple.MobileSMS"
+settings = [{ key = "MMSShowSubject", label = "Show subject field", kind = "boolean" }]
+[[domains]]
+name = "Music"
+id = "com.apple.Music"
+settings = [{ key = "userWantsPlaybackNotifications", label = "Show song notifications", kind = "boolean" }]
+[[domains]]
+name = "Launch Services"
+id = "com.apple.LaunchServices"
+settings = [{ key = "LSQuarantine", label = "Application quarantine warning", kind = "boolean" }]
+[[domains]]
+name = "Help Viewer"
+id = "com.apple.helpviewer"
+settings = [{ key = "DevMode", label = "Pin Help window above others", kind = "boolean" }]
+[[domains]]
+name = "Calendar"
+id = "com.apple.iCal"
+settings = [{ key = "RecentlyUsedTimeZones", label = "Recently used time zones" }]
+[[domains]]
+name = "Apple Intelligence"
+id = "com.apple.CloudSubscriptionFeatures.optIn"
+settings = [{ key = "545129924", label = "Enabled", kind = "boolean" }]
+[[domains]]
+name = "General"
+id = "NSGlobalDomain"
+settings = [
+  { key = "NSCloseAlwaysConfirmsChanges", label = "Confirm changes when closing documents", kind = "boolean" },
+  { key = "NSQuitAlwaysKeepsWindow", label = "Keep windows when quitting applications", kind = "boolean" },
+]
